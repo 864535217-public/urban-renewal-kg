@@ -1,0 +1,37 @@
+weights:
+  intensity_utilization: 0.30
+  functional_mix:        0.20
+  facility_balance:      0.20
+  market_pressure:       0.15
+  adjacency_synergy:     0.15
+
+options:
+  normalize: 'quantile'
+  topn: 50
+
+fields:
+  building:
+    floors:     DSCS
+    floor_area: DSJZMJ
+    foot_area:  JDMJ
+    height:     JZGD
+    use:        SJYT
+    year:       JZND
+
+  population:
+    pop:        CZRK
+
+  housing_price:
+    price:      FJ
+
+  gdp:
+    gdp:        GDP
+    note:       BZ
+
+  facility:
+    type:       SSLX
+    level:      SSDJ
+    name:       NAME
+
+  landuse:
+    class:      DLBM     # 若要中文类别可换 DLMC

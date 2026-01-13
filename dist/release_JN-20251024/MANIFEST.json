@@ -1,0 +1,147 @@
+[
+  {
+    "path": "cfg/CONFIG.yaml",
+    "size": 471,
+    "sha256": "1a08c1893dd4290f271dd8913bf4bef12861f2246e43b3895e7ba86959b39baf"
+  },
+  {
+    "path": "cfg/METRICS.yaml",
+    "size": 618,
+    "sha256": "762dcb3fdf64fb8b1133b7f1d2a1c26cba81c298af61825cce18640fef4db9e1"
+  },
+  {
+    "path": "cfg/REGISTRY.yaml",
+    "size": 4058,
+    "sha256": "47e6e9457c8ef09cb0cb6baebd79ea2ced76a0a4ea68be6b2047ae52fc6e1fff"
+  },
+  {
+    "path": "outputs/figs/block_scores_hist.png",
+    "size": 29274,
+    "sha256": "a065959ef14f04c5673298793a2ce51a27872ae7d5c48207fc7c6824857535e2"
+  },
+  {
+    "path": "outputs/figs/degree_hist.png",
+    "size": 35909,
+    "sha256": "9e983119029eb5c09088a8ca36fae476b16cfc657eea1b7fd2970cef59cc0b59"
+  },
+  {
+    "path": "outputs/figs/node_class_counts.png",
+    "size": 104761,
+    "sha256": "a1a3bc7cd1c9391d41c845e40ea133d79bfa26959062d720b277a84fb85d100a"
+  },
+  {
+    "path": "outputs/figs/top_blocks_bar.png",
+    "size": 79727,
+    "sha256": "f3e284b1fed4cf5209635b0223cf3bebf3617b75742d4a239b31ecfebd3f89e2"
+  },
+  {
+    "path": "outputs/kg/edges_adjacent.csv",
+    "size": 24694,
+    "sha256": "b916c6a705b21519f14b69c24791e7d33441c9168f0cc193a2b0567efeabba9b"
+  },
+  {
+    "path": "outputs/kg/edges_all.csv",
+    "size": 15200726,
+    "sha256": "f495015bbf06f3dc40b6b0bc6a4f429dd010fd771669a0a3d61d8037eb8462ca"
+  },
+  {
+    "path": "outputs/kg/edges_evaluates.csv",
+    "size": 673388,
+    "sha256": "1f10e46f29e2b4185262b072ab84117535d58e6414aaacd2a006a92a9ee54201"
+  },
+  {
+    "path": "outputs/kg/edges_overlaps.csv",
+    "size": 41076,
+    "sha256": "5204513440d115228fc1de2c9e2364e915de5d85e111ae2f9205c076e8659da3"
+  },
+  {
+    "path": "outputs/kg/edges_within.csv",
+    "size": 14461667,
+    "sha256": "1e1d95becd0d1c839643a7c63f7545689964ce6471ea60a7742859ef084449c7"
+  },
+  {
+    "path": "outputs/kg/nodes_all.csv",
+    "size": 65662488,
+    "sha256": "6e804078d7313b19e1423eaa1a708eab54822cdb59e2a55ca16bc786254a8a45"
+  },
+  {
+    "path": "outputs/metrics/block_mix_entropy.csv",
+    "size": 1597,
+    "sha256": "57f0b389b705e4c008217a3b47bf6decd96903dae6a68fd489cc9b95fbd5afb6"
+  },
+  {
+    "path": "outputs/metrics/block_scores.csv",
+    "size": 406704,
+    "sha256": "210d942ce57af38b0b21a698be8275c5e7f648c5d3916bcb0b0d61c22fd33e33"
+  },
+  {
+    "path": "outputs/metrics/node_degrees.csv",
+    "size": 74727708,
+    "sha256": "d9451eb112ff79aba2109542fd63a925534e9ab263ec674b97dffa682161673f"
+  },
+  {
+    "path": "outputs/metrics/score_components.csv",
+    "size": 1638500,
+    "sha256": "6c89e1a4f6e79e1843b059ef0d7dc80629a2fc50685bc0940c2e729788975cab"
+  },
+  {
+    "path": "outputs/metrics/structure_summary.csv",
+    "size": 583,
+    "sha256": "0107760ed9044130b22c775c8da25c9b3e893a6071f738f657192384864b45e9"
+  },
+  {
+    "path": "outputs/tables/structure_summary_copy.csv",
+    "size": 583,
+    "sha256": "0107760ed9044130b22c775c8da25c9b3e893a6071f738f657192384864b45e9"
+  },
+  {
+    "path": "outputs/tables/summary_nodes_by_class.csv",
+    "size": 350,
+    "sha256": "03b1895f7db25d5d9bea1d2f2ea3efaa2212f4595f4214985ba1d7f497e7c38d"
+  },
+  {
+    "path": "outputs/tables/topn_blocks.csv",
+    "size": 811,
+    "sha256": "b019b9e3000c95ea30d91444f1483c8454fb79373bdf3d125e17eb1c5ae4b1bb"
+  },
+  {
+    "path": "outputs/validation/area_length_stats.csv",
+    "size": 1720,
+    "sha256": "74da3c526ace594f253570300ad6adc14bcc4c87584b43af8aeb3c55ad470132"
+  },
+  {
+    "path": "outputs/validation/edge_duplicates.csv",
+    "size": 5559300,
+    "sha256": "473240453eaa381c49f896eaafba636fc60ebadaa26c5a698365409f54d82a33"
+  },
+  {
+    "path": "outputs/validation/edge_orphans.csv",
+    "size": 35030551,
+    "sha256": "b332774c5192ff90117fdddacea80d2455a9d3d7c40eb924f0f133039b283ff7"
+  },
+  {
+    "path": "outputs/validation/edge_selfloops.csv",
+    "size": 678352,
+    "sha256": "6e274face7ef78acb8eef4ccb70f951d1d7aacde81eaecfcd15d4b2c02c8f4b8"
+  },
+  {
+    "path": "outputs/validation/evaluates_mismatch.csv",
+    "size": 442101,
+    "sha256": "c5643488a30db28068d650dc6d4e5cb3fe51b84eb1f56d24138d1a081544633e"
+  },
+  {
+    "path": "outputs/validation/evaluates_pairs_stat.csv",
+    "size": 217,
+    "sha256": "18684582e6563e1a4bab6ab6664b112512abbbead5ccbd96fcc439e6c8c79e82"
+  },
+  {
+    "path": "outputs/validation/evaluates_with_classes.csv",
+    "size": 703393,
+    "sha256": "ca95d574b839ed831a4686259c94a2d9eb25b7ed238a66d296efdedb663ff39b"
+  },
+  {
+    "path": "outputs/validation/validation_summary.csv",
+    "size": 136,
+    "sha256": "d366f7188e1e3c28f3b8704e7f2945d550216588c29bbcb160f3b885af9ec9de"
+  }
+]

@@ -1,0 +1,21 @@
+crs: 'EPSG:4490'          # 源数据统一坐标（CGCS2000，经纬度）
+target_crs: 'EPSG:32650'  # 面积/长度计算用 UTM 50N（适合济南）
+
+ids:
+  method: 'h3+metric'
+  precision_xy: 6
+  include_metric: true
+
+privacy:
+  export_geometry: false   # 对外不导出几何
+  hash_id: true            # 节点:ID 做哈希脱敏
+
+spatial:
+  unit_mapping_threshold_m: 0.0
+
+topology:
+  simplify_m: 0.2
+  snap_m: 2.0
+
+outputs:
+  release_name: 'crsit_stock_release'

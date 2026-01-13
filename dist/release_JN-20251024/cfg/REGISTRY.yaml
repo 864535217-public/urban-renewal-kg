@@ -1,0 +1,147 @@
+datasets:
+
+  # === 存量现状评估（6 条） ===
+  city_eval:                  # 1-城区范围现状评估数据
+    id: 1
+    group: StockEval
+    path: "cl/1.shp"
+    geom: polygon
+    fields: { code: KJDYDM, name: KJDYMC }   # 片区代码/名称
+
+  community_eval:             # 5-城区社区/村现状评估数据
+    id: 5
+    group: StockEval
+    path: "cl/5.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  urban_entity_eval:          # 7-城区实体地域现状评估数据
+    id: 7
+    group: StockEval
+    path: "cl/7.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  special_function_eval:      # 8-城区特定功能区现状评估数据
+    id: 8
+    group: StockEval
+    path: "cl/8.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  planning_unit_eval:         # 10-详细规划单元现状评估数据
+    id: 10
+    group: StockEval
+    path: "cl/10.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  planning_block_eval:        # 12-详细规划地块评估数据
+    id: 12
+    group: StockEval
+    path: "cl/12.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  # === 基础信息（12 条 + 1 条） ===
+  gdp:                        # 2-GDP（带分区备注 BZ）
+    id: 2
+    group: BasicInfo
+    path: "cl/2.shp"
+    geom: polygon
+    fields: { code: KJDYDM, name: KJDYMC, gdp: GDP, note: BZ }
+
+  city_extent:                # 3-城区范围
+    id: 3
+    group: BasicInfo
+    path: "cl/3.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  communities:                # 4-城区社区/村
+    id: 4
+    group: BasicInfo
+    path: "cl/4.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  urban_entity_extent:        # 6-城区实体地域范围
+    id: 6
+    group: BasicInfo
+    path: "cl/6.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  planning_unit:              # 9-详细规划单元（含 FAR）
+    id: 9
+    group: BasicInfo
+    path: "cl/9.shp"
+    geom: polygon
+    fields: { code: DM, name: MC, far: RJL }
+
+  planning_block:             # 11-详细规划地块（含 FAR）
+    id: 11
+    group: BasicInfo
+    path: "cl/11.shp"
+    geom: polygon
+    fields: { code: DM, name: MC, far: RJL }
+
+  special_function_zone:      # 13-详细规划特定功能区
+    id: 13
+    group: BasicInfo
+    path: "cl/13.shp"
+    geom: polygon
+    fields: { code: DM, name: MC }
+
+  housing_price:              # 14-房价
+    id: 14
+    group: BasicInfo
+    path: "cl/14.shp"
+    geom: polygon
+    fields: { code: DM, name: MC, price: FJ }
+
+  bldg_info_db:               # 15-房屋建筑信息数据库（多字段）
+    id: 15
+    group: BuildingDB
+    path: "cl/15.shp"
+    geom: polygon              # 若是点或多面，请改成实际几何
+    fields:
+      code:        JZBH       # 建筑编号
+      name:        JZMC       # 建筑名称
+      floors:      DSCS       # 层数
+      floor_area:  DSJZMJ     # 地上建筑面积
+      foot_area:   JDMJ       # 建筑占地/基底面积
+      height:      JZGD       # 建筑高度
+      use:         SJYT       # 实际用途
+      year:        JZND       # 建筑年代
+      yxjz:        YXJZ       # 异形建筑(0/1)
+      dz:          DZ         # 结构/层型等内部标识（如有）
+      lybj:        LYBJ       # 历史建筑标记（如有）
+
+  population:                 # 16-人口（栅格或面聚合）
+    id: 16
+    group: BasicInfo
+    path: "cl/16.shp"
+    geom: polygon
+    fields: { code: KJDYDM, name: KJDYMC, pop: CZRK }
+
+  facilities:                 # 17-设施（点）
+    id: 17
+    group: BasicInfo
+    path: "cl/17.shp"
+    geom: point
+    fields: { type: SSLX, level: SSDJ, name: NAME }
+
+  landuse_status:             # 18-土地利用现状（DLBM/DLMC）
+    id: 18
+    group: BasicInfo
+    path: "cl/18.shp"
+    geom: polygon
+    fields: { code: DLBM, name: DLMC, tenure: QSXZ }
+
+  admin_boundaries:           # 19-行政区
+    id: 19
+    group: BasicInfo
+    path: "cl/19.shp"
+    geom: polygon
+    fields: { code: XZQDM, name: XZQMC }
